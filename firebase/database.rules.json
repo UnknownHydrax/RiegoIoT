@@ -1,0 +1,29 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "riego": {
+      "sensor": {
+        ".read": "auth != null",
+        ".write": "auth != null && auth.uid === 'REEMPLAZAR_POR_UID_DEL_ESP32'",
+        ".validate": "newData.hasChildren(['temp', 'hum', 'ts'])"
+      },
+      "historial": {
+        ".read": "auth != null",
+        ".indexOn": ["ts"],
+        "$id": {
+          ".write": "auth != null && auth.uid === 'REEMPLAZAR_POR_UID_DEL_ESP32'",
+          ".validate": "newData.hasChildren(['temp', 'hum', 'ts'])"
+        }
+      },
+      "control": {
+        ".read": "auth != null",
+        ".write": "auth != null",
+        "auto":     { ".validate": "newData.isBoolean()" },
+        "ledRojo":  { ".validate": "newData.isBoolean()" },
+        "ledVerde": { ".validate": "newData.isBoolean()" },
+        "umbral":   { ".validate": "newData.isNumber() && newData.val() >= 10 && newData.val() <= 90" }
+      }
+    }
+  }
+}

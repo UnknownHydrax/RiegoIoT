@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "67376267700",
+    "firebase_url": "https://riego-iot-36789-default-rtdb.firebaseio.com",
+    "project_id": "riego-iot-36789",
+    "storage_bucket": "riego-iot-36789.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:67376267700:android:a88ad9187b8e2ecd06b2e1",
+        "android_client_info": {
+          "package_name": "cl.inacap.riegoiot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARKzsp9oVXbTJBtNUMq7zwAjGbg2RW6us"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

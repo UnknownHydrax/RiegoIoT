@@ -1,0 +1,385 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" font-family="Arial" font-size="13">
+<rect width="1000" height="470" fill="#fff"/>
+<rect x="275" y="40" width="572" height="300" rx="8" fill="#f3eee3" stroke="#bbb"/>
+<rect x="280" y="50" width="562" height="22" fill="#cfe3ff"/><text x="278" y="46" font-size="12" fill="#1565c0">Riel GND (−)</text>
+<rect x="275" y="205" width="572" height="22" fill="#e6dfd0"/>
+<circle cx="300" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="300" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="300" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="300" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="300" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="300" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="300" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="300" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="300" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="300" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="300" cy="61" r="3" fill="#1565c0"/>
+<circle cx="318" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="318" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="318" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="318" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="318" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="318" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="318" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="318" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="318" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="318" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="318" cy="61" r="3" fill="#1565c0"/>
+<circle cx="336" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="336" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="336" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="336" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="336" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="336" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="336" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="336" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="336" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="336" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="336" cy="61" r="3" fill="#1565c0"/>
+<circle cx="354" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="354" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="354" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="354" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="354" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="354" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="354" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="354" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="354" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="354" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="354" cy="61" r="3" fill="#1565c0"/>
+<circle cx="372" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="372" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="372" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="372" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="372" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="372" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="372" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="372" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="372" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="372" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="372" cy="61" r="3" fill="#1565c0"/>
+<text x="367" y="107" font-size="10" fill="#777">5</text>
+<circle cx="390" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="390" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="390" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="390" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="390" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="390" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="390" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="390" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="390" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="390" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="390" cy="61" r="3" fill="#1565c0"/>
+<circle cx="408" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="408" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="408" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="408" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="408" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="408" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="408" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="408" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="408" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="408" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="408" cy="61" r="3" fill="#1565c0"/>
+<circle cx="426" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="426" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="426" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="426" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="426" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="426" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="426" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="426" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="426" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="426" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="426" cy="61" r="3" fill="#1565c0"/>
+<circle cx="444" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="444" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="444" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="444" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="444" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="444" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="444" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="444" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="444" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="444" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="444" cy="61" r="3" fill="#1565c0"/>
+<circle cx="462" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="462" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="462" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="462" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="462" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="462" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="462" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="462" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="462" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="462" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="462" cy="61" r="3" fill="#1565c0"/>
+<text x="457" y="107" font-size="10" fill="#777">10</text>
+<circle cx="480" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="480" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="480" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="480" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="480" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="480" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="480" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="480" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="480" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="480" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="480" cy="61" r="3" fill="#1565c0"/>
+<circle cx="498" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="498" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="498" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="498" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="498" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="498" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="498" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="498" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="498" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="498" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="498" cy="61" r="3" fill="#1565c0"/>
+<circle cx="516" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="516" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="516" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="516" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="516" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="516" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="516" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="516" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="516" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="516" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="516" cy="61" r="3" fill="#1565c0"/>
+<circle cx="534" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="534" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="534" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="534" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="534" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="534" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="534" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="534" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="534" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="534" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="534" cy="61" r="3" fill="#1565c0"/>
+<circle cx="552" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="552" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="552" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="552" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="552" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="552" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="552" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="552" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="552" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="552" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="552" cy="61" r="3" fill="#1565c0"/>
+<text x="547" y="107" font-size="10" fill="#777">15</text>
+<circle cx="570" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="570" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="570" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="570" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="570" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="570" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="570" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="570" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="570" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="570" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="570" cy="61" r="3" fill="#1565c0"/>
+<circle cx="588" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="588" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="588" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="588" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="588" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="588" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="588" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="588" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="588" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="588" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="588" cy="61" r="3" fill="#1565c0"/>
+<circle cx="606" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="606" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="606" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="606" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="606" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="606" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="606" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="606" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="606" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="606" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="606" cy="61" r="3" fill="#1565c0"/>
+<circle cx="624" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="624" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="624" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="624" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="624" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="624" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="624" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="624" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="624" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="624" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="624" cy="61" r="3" fill="#1565c0"/>
+<circle cx="642" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="642" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="642" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="642" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="642" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="642" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="642" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="642" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="642" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="642" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="642" cy="61" r="3" fill="#1565c0"/>
+<text x="637" y="107" font-size="10" fill="#777">20</text>
+<circle cx="660" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="660" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="660" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="660" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="660" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="660" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="660" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="660" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="660" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="660" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="660" cy="61" r="3" fill="#1565c0"/>
+<circle cx="678" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="678" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="678" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="678" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="678" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="678" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="678" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="678" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="678" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="678" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="678" cy="61" r="3" fill="#1565c0"/>
+<circle cx="696" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="696" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="696" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="696" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="696" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="696" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="696" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="696" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="696" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="696" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="696" cy="61" r="3" fill="#1565c0"/>
+<circle cx="714" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="714" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="714" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="714" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="714" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="714" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="714" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="714" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="714" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="714" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="714" cy="61" r="3" fill="#1565c0"/>
+<circle cx="732" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="732" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="732" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="732" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="732" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="732" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="732" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="732" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="732" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="732" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="732" cy="61" r="3" fill="#1565c0"/>
+<text x="727" y="107" font-size="10" fill="#777">25</text>
+<circle cx="750" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="750" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="750" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="750" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="750" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="750" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="750" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="750" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="750" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="750" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="750" cy="61" r="3" fill="#1565c0"/>
+<circle cx="768" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="768" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="768" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="768" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="768" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="768" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="768" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="768" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="768" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="768" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="768" cy="61" r="3" fill="#1565c0"/>
+<circle cx="786" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="786" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="786" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="786" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="786" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="786" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="786" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="786" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="786" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="786" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="786" cy="61" r="3" fill="#1565c0"/>
+<circle cx="804" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="804" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="804" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="804" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="804" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="804" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="804" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="804" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="804" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="804" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="804" cy="61" r="3" fill="#1565c0"/>
+<circle cx="822" cy="120" r="3" fill="#8a7f6a"/>
+<circle cx="822" cy="138" r="3" fill="#8a7f6a"/>
+<circle cx="822" cy="156" r="3" fill="#8a7f6a"/>
+<circle cx="822" cy="174" r="3" fill="#8a7f6a"/>
+<circle cx="822" cy="192" r="3" fill="#8a7f6a"/>
+<circle cx="822" cy="240" r="3" fill="#8a7f6a"/>
+<circle cx="822" cy="258" r="3" fill="#8a7f6a"/>
+<circle cx="822" cy="276" r="3" fill="#8a7f6a"/>
+<circle cx="822" cy="294" r="3" fill="#8a7f6a"/>
+<circle cx="822" cy="312" r="3" fill="#8a7f6a"/>
+<circle cx="822" cy="61" r="3" fill="#1565c0"/>
+<text x="817" y="107" font-size="10" fill="#777">30</text>
+<text x="278" y="124" font-size="10" fill="#777">a</text>
+<text x="278" y="142" font-size="10" fill="#777">b</text>
+<text x="278" y="160" font-size="10" fill="#777">c</text>
+<text x="278" y="178" font-size="10" fill="#777">d</text>
+<text x="278" y="196" font-size="10" fill="#777">e</text>
+<text x="278" y="244" font-size="10" fill="#777">f</text>
+<text x="278" y="262" font-size="10" fill="#777">g</text>
+<text x="278" y="280" font-size="10" fill="#777">h</text>
+<text x="278" y="298" font-size="10" fill="#777">i</text>
+<text x="278" y="316" font-size="10" fill="#777">j</text>
+<rect x="30" y="60" width="170" height="320" rx="10" fill="#263238"/><text x="115" y="88" fill="#fff" text-anchor="middle" font-weight="bold">ESP32</text>
+<text x="190" y="124" fill="#fff" text-anchor="end">3V3</text><circle cx="205" cy="120" r="4" fill="#ffd54f"/>
+<text x="190" y="174" fill="#fff" text-anchor="end">GPIO 4</text><circle cx="205" cy="170" r="4" fill="#ffd54f"/>
+<text x="190" y="224" fill="#fff" text-anchor="end">GPIO 26</text><circle cx="205" cy="220" r="4" fill="#ffd54f"/>
+<text x="190" y="274" fill="#fff" text-anchor="end">GPIO 27</text><circle cx="205" cy="270" r="4" fill="#ffd54f"/>
+<text x="190" y="324" fill="#fff" text-anchor="end">GND</text><circle cx="205" cy="320" r="4" fill="#ffd54f"/>
+<polyline points="205,120 250,120 250,100 336,100 336,120" fill="none" stroke="#d32f2f" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="205,170 262,170 262,95 354,95 354,120" fill="none" stroke="#f9a825" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="205,220 274,220 274,90 498,90 498,120" fill="none" stroke="#c62828" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="205,270 286,270 286,85 642,85 642,120" fill="none" stroke="#2e7d32" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="205,320 215,320 215,61 300,61" fill="none" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="310" y="225" width="84" height="95" rx="5" fill="#1e88e5"/><text x="345" y="262" fill="#fff" text-anchor="middle" font-weight="bold">DHT11</text>
+<rect x="334" y="192" width="4" height="40" fill="#bbb"/><text x="336" y="305" fill="#fff" text-anchor="middle" font-size="11">+</text>
+<rect x="352" y="192" width="4" height="40" fill="#bbb"/><text x="354" y="305" fill="#fff" text-anchor="middle" font-size="11">OUT</text>
+<rect x="370" y="192" width="4" height="40" fill="#bbb"/><text x="372" y="305" fill="#fff" text-anchor="middle" font-size="11">−</text>
+<polyline points="372,138 372,138" fill="none" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="372,138 372,61" fill="none" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/>
+<line x1="498" y1="156" x2="570" y2="156" stroke="#777" stroke-width="2"/><rect x="506" y="150" width="56" height="12" fill="#d7ccc8" stroke="#5d4037"/>
+<text x="534.0" y="146" text-anchor="middle" font-size="10">220 Ω</text>
+<circle cx="579.0" cy="178" r="16" fill="#ef5350" opacity="0.85"/>
+<line x1="570" y1="192" x2="570" y2="174" stroke="#555" stroke-width="3"/><line x1="588" y1="192" x2="588" y2="174" stroke="#555" stroke-width="3"/>
+<text x="579.0" y="226" text-anchor="middle" font-weight="bold">LED rojo</text>
+<text x="570" y="209" text-anchor="middle" font-size="10">A+</text><text x="588" y="209" text-anchor="middle" font-size="10">K−</text>
+<polyline points="588,138 588,61" fill="none" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/>
+<line x1="642" y1="156" x2="714" y2="156" stroke="#777" stroke-width="2"/><rect x="650" y="150" width="56" height="12" fill="#d7ccc8" stroke="#5d4037"/>
+<text x="678.0" y="146" text-anchor="middle" font-size="10">220 Ω</text>
+<circle cx="723.0" cy="178" r="16" fill="#66bb6a" opacity="0.85"/>
+<line x1="714" y1="192" x2="714" y2="174" stroke="#555" stroke-width="3"/><line x1="732" y1="192" x2="732" y2="174" stroke="#555" stroke-width="3"/>
+<text x="723.0" y="226" text-anchor="middle" font-weight="bold">LED verde</text>
+<text x="714" y="209" text-anchor="middle" font-size="10">A+</text><text x="732" y="209" text-anchor="middle" font-size="10">K−</text>
+<polyline points="732,138 732,61" fill="none" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="500" y="400" text-anchor="middle" fill="#444">Cada LED: GPIO → resistencia 220 Ω → pata larga (A+) ; pata corta (K−) → riel GND</text>
+<text x="500" y="425" text-anchor="middle" fill="#444">El orden de los 3 pines del DHT11 varía según el módulo: confirma la serigrafía (+ / OUT / −)</text>
+</svg>

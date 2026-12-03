@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "author": "Laura Soto - Caciano Higueras",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht1", "top": -105.3, "left": -120, "attrs": { "temperature": "24", "humidity": "48" } },
+    { "type": "wokwi-led", "id": "ledR", "top": -90, "left": 180, "attrs": { "color": "red" } },
+    { "type": "wokwi-led", "id": "ledV", "top": -90, "left": 250, "attrs": { "color": "green" } },
+    { "type": "wokwi-resistor", "id": "rR", "top": -20, "left": 170, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "rV", "top": -20, "left": 240, "rotate": 90, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "dht1:VCC", "esp:3V3", "red", [ "v0" ] ],
+    [ "dht1:GND", "esp:GND.1", "black", [ "v0" ] ],
+    [ "dht1:SDA", "esp:4", "gold", [ "v0" ] ],
+    [ "esp:26", "rR:1", "red", [ "v0" ] ],
+    [ "rR:2", "ledR:A", "red", [ "v0" ] ],
+    [ "ledR:C", "esp:GND.2", "black", [ "v0" ] ],
+    [ "esp:27", "rV:1", "green", [ "v0" ] ],
+    [ "rV:2", "ledV:A", "green", [ "v0" ] ],
+    [ "ledV:C", "esp:GND.2", "black", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
